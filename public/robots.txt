@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adeshkolte.github.io/Rust-Web3/sitemap.xml

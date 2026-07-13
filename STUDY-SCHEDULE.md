@@ -102,7 +102,7 @@ Practice shared references, mutable references, non-lexical lifetimes, dangling-
 
 ### Day 5 — Arithmetic audit lab
 
-Review [`crates/audit-labs/src/arithmetic.rs`](crates/audit-labs/src/arithmetic.rs) before reading its test section:
+Open the [runnable audit labs](practice/labs.md#lab-collections), then review the arithmetic collection before reading its test section:
 
 - identify the assets;
 - write the arithmetic invariants;

@@ -2,6 +2,8 @@
 
 An industry-oriented, security-first course that takes a programmer from basic Rust to independent Rust smart-contract audits.
 
+**Web course:** <https://adeshkolte.github.io/Rust-Web3/>
+
 Version: 1.0  
 Reference toolchain: Rust 1.97.0, edition 2024  
 Time commitment: 24 weeks at 15–20 hours/week, or a 12-week intensive at 30–40 hours/week

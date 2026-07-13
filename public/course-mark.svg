@@ -1,0 +1,22 @@
+<svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shield" x1="81" y1="62" x2="340" y2="359" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4DD7B3"/>
+      <stop offset="1" stop-color="#087F67"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="120" y1="91" x2="306" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10263A"/>
+      <stop offset="1" stop-color="#07111F"/>
+    </linearGradient>
+    <filter id="glow" x="22" y="26" width="376" height="374" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <path d="M210 42L350 96V198C350 289 292 353 210 382C128 353 70 289 70 198V96L210 42Z" fill="#12B58F" fill-opacity="0.22" filter="url(#glow)"/>
+  <path d="M210 48L342 99V197C342 281 289 341 210 370C131 341 78 281 78 197V99L210 48Z" fill="url(#shield)"/>
+  <path d="M210 72L319 114V196C319 266 276 317 210 344C144 317 101 266 101 196V114L210 72Z" fill="url(#inner)"/>
+  <path d="M210 119L273 156V228L210 265L147 228V156L210 119Z" stroke="#4DD7B3" stroke-width="9"/>
+  <path d="M181 176L210 159L239 176V210L210 227L181 210V176Z" fill="#4DD7B3"/>
+  <circle cx="210" cy="193" r="10" fill="#07111F"/>
+  <path d="M210 227V254M147 156L124 143M273 156L296 143M147 228L124 241M273 228L296 241" stroke="#4DD7B3" stroke-width="7" stroke-linecap="round"/>
+</svg>
