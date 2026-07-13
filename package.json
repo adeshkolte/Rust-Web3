@@ -1,0 +1,14 @@
+{
+  "name": "rust-web3-security-bootcamp-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:data": "node tools/build-site-data.mjs",
+    "docs:dev": "npm run docs:data && vitepress dev .",
+    "docs:build": "npm run docs:data && vitepress build .",
+    "docs:preview": "vitepress preview ."
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4"
+  }
+}

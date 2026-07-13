@@ -2,4 +2,8 @@
 **/*.rs.bk
 *.profraw
 .DS_Store
-
+node_modules/
+.vitepress/cache/
+.vitepress/dist/
+.vitepress/.temp/
+public/data/
