@@ -32,18 +32,20 @@ That is enough for an accelerated introduction, not professional independence. P
 
 ## Start here
 
-1. Read [book/00-course-map.md](book/00-course-map.md).
-2. Install the toolchain in [book/01-setup-and-study-system.md](book/01-setup-and-study-system.md).
-3. Take the diagnostic without notes.
-4. Follow the weekly gates. Do not skip a gate because the reading felt easy.
-5. Run `cargo test --workspace` after installing Rust.
-6. Use the generated exercise bank in `generated/` and the runnable examples in `crates/audit-labs`.
-7. Complete every report in `portfolio/` before claiming audit readiness.
+1. Follow the practical [study schedule](STUDY-SCHEDULE.md).
+2. Read [book/00-course-map.md](book/00-course-map.md).
+3. Install the toolchain in [book/01-setup-and-study-system.md](book/01-setup-and-study-system.md).
+4. Take the diagnostic without notes.
+5. Follow the weekly gates. Do not skip a gate because the reading felt easy.
+6. Run `cargo test --workspace` after installing Rust.
+7. Use the generated exercise bank in `generated/` and the runnable examples in `crates/audit-labs`.
+8. Complete every report in `portfolio/` before claiming audit readiness.
 
 ## Course contents
 
 | File | Purpose |
 | --- | --- |
+| `STUDY-SCHEDULE.md` | Practical daily routine, first-week plan and 24-week checklist |
 | `book/00-course-map.md` | Outcomes, 24-week sequence, gates, grading |
 | `book/01-setup-and-study-system.md` | Environment, daily routine, study hacks |
 | `book/02-rust-core.md` | Weeks 1–3 lessons in simple English |
@@ -106,4 +108,3 @@ The course was checked against official documentation available on 13 July 2026.
 - Arbitrum Stylus: <https://docs.arbitrum.io/stylus/stylus-gentle-introduction>
 - MultiversX smart contracts: <https://docs.multiversx.com/developers/smart-contracts/>
 - Halo2: <https://zcash.github.io/halo2/>
-
